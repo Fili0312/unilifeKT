@@ -1,0 +1,173 @@
+{
+  "name": "frame_singola_categoria",
+  "version": 33,
+  "source-key": {
+    "type": "figma",
+    "file": "BXvwiUvB2zKmVtA2GJNey7",
+    "node": "1:13",
+    "version": "2207615175493971369",
+    "component-id": "71ebedc68338f2dfb4ceac0b72da1a0a909c40d4"
+  },
+  "default": "FrameSingolaCategoria",
+  "design": {
+    "atoms": [
+      {
+        "type": "group",
+        "id": "top_level",
+        "root": "true"
+      },
+      {
+        "type": "group",
+        "id": "123"
+      },
+      {
+        "type": "text",
+        "id": "Discoteca"
+      },
+      {
+        "type": "image",
+        "id": "ic_disco_scuro 1"
+      }
+    ],
+    "modes": {
+      "FrameSingolaCategoria": {
+        "rules": [
+          {
+            "id": "top_level",
+            "padding": {
+              "top": 3.0,
+              "right": 10.0,
+              "bottom": 3.0
+            },
+            "border-radius": 32.0,
+            "tap-handler": "$clickCategoria",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "shrink"
+              },
+              "height-constraints": {
+                "sizing-mode": "shrink"
+              }
+            },
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "children": [
+              "123",
+              "Discoteca"
+            ],
+            "item-spacing": 5.0,
+            "background-color": {
+              "alpha": 0.4470588235294118,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "123",
+            "padding": 8.0,
+            "border-radius": 100.0,
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.24705882352941178,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 4.0,
+              "offset-x": 0.0,
+              "offset-y": 4.0,
+              "spread": 0.0,
+              "blend-mode": "normal"
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 55.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 54.0
+              }
+            },
+            "children": [
+              "ic_disco_scuro 1"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "Discoteca",
+            "font-weight": 500.0,
+            "color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            },
+            "text-content": "$TestoCategoria",
+            "overflow": "visible",
+            "text-align": "left",
+            "text-align-vertical": "center",
+            "text-size": 24.0,
+            "letter-spacing": -0.48,
+            "typeface": "Afacad"
+          },
+          {
+            "id": "ic_disco_scuro 1",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 38.0
+              }
+            },
+            "image-content": "$IconaCategoria",
+            "scale": "cover"
+          }
+        ]
+      }
+    }
+  },
+  "parameters": {
+    "clickCategoria": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "TestoCategoria": {
+      "data-type": "text",
+      "required": false,
+      "description": ""
+    },
+    "IconaCategoria": {
+      "data-type": "image",
+      "required": false,
+      "description": ""
+    }
+  },
+  "previews": [
+    {
+      "design": "FrameSingolaCategoria",
+      "size": {
+        "width": 160.0,
+        "height": 60.0
+      },
+      "parameters": {
+        "TestoCategoria": "Discoteca",
+        "IconaCategoria": "ic_disco_scuro_1.png"
+      }
+    }
+  ],
+  "adin-component-search-paths": [],
+  "image-search-paths": [],
+  "vector-search-paths": []
+}

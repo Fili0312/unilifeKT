@@ -1,0 +1,662 @@
+{
+  "name": "home_screen_figma",
+  "version": 33,
+  "source-key": {
+    "type": "figma",
+    "file": "BXvwiUvB2zKmVtA2GJNey7",
+    "node": "1:17",
+    "version": "2207615175493971369",
+    "component-id": "83a5b3f8b2b3bd22b8792abc553bc5b2bfaf6da2"
+  },
+  "default": "Home screen figma",
+  "design": {
+    "atoms": [
+      {
+        "type": "group",
+        "id": "top_level",
+        "root": "true"
+      },
+      {
+        "type": "group",
+        "id": "header"
+      },
+      {
+        "type": "group",
+        "id": "Frame 2"
+      },
+      {
+        "type": "group",
+        "id": "EventList"
+      },
+      {
+        "type": "group",
+        "id": "sfumatura"
+      },
+      {
+        "type": "group",
+        "id": "logo e cerca"
+      },
+      {
+        "type": "group",
+        "id": "CategoryList"
+      },
+      {
+        "type": "image",
+        "id": "logo_unilife_no_background 1"
+      },
+      {
+        "type": "text",
+        "id": "UniLife"
+      },
+      {
+        "type": "group",
+        "id": "Frame 6"
+      },
+      {
+        "type": "group",
+        "id": "cerca"
+      },
+      {
+        "type": "group",
+        "id": "ic_search 1"
+      },
+      {
+        "type": "vector",
+        "id": "Vector"
+      },
+      {
+        "type": "text",
+        "id": "PROSSIMI EVENTI"
+      },
+      {
+        "type": "group",
+        "id": "prenotazioni"
+      },
+      {
+        "type": "group",
+        "id": "home"
+      },
+      {
+        "type": "group",
+        "id": "mappa"
+      },
+      {
+        "type": "group",
+        "id": "profile"
+      },
+      {
+        "type": "vector",
+        "id": "ic_ticket"
+      },
+      {
+        "type": "vector",
+        "id": "3"
+      },
+      {
+        "type": "vector",
+        "id": "2"
+      },
+      {
+        "type": "vector",
+        "id": "9"
+      }
+    ],
+    "modes": {
+      "Home screen figma": {
+        "rules": [
+          {
+            "id": "top_level",
+            "main-axis-align": "start",
+            "cross-axis-align": "start",
+            "children": [
+              "header",
+              "Frame 2",
+              "EventList",
+              "sfumatura"
+            ],
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 0.9490196078431372
+            }
+          },
+          {
+            "id": "header",
+            "padding": {
+              "top": 40.0,
+              "bottom": 30.0
+            },
+            "border-radius": "$borderRadius",
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.24705882352941178,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 4.0,
+              "offset-x": 0.0,
+              "offset-y": 4.0,
+              "spread": 0.0,
+              "blend-mode": "normal"
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 244.0
+              }
+            },
+            "main-axis-align": "start",
+            "cross-axis-align": "start",
+            "children": [
+              "logo e cerca",
+              "CategoryList"
+            ],
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 10.416666666666664,
+              "saturation": 0.5647058823529412,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "Frame 2",
+            "padding": {
+              "left": 12.0,
+              "top": 20.0,
+              "right": 8.0,
+              "bottom": 20.0
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 73.0
+              }
+            },
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "children": [
+              "PROSSIMI EVENTI"
+            ],
+            "item-spacing": 10.0
+          },
+          {
+            "id": "EventList",
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "cross-axis-align": "start",
+            "children": "$eventoContent",
+            "item-spacing": 10.0,
+            "scrollable": true
+          },
+          {
+            "id": "sfumatura",
+            "padding": {
+              "bottom": 25.0
+            },
+            "border-radius": "$borderRadiusFooter",
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.4980392156862745,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 13.0,
+              "offset-x": 0.0,
+              "offset-y": 8.0,
+              "spread": 11.0,
+              "blend-mode": "normal"
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 112.0
+              }
+            },
+            "arrangement": "row",
+            "children": [
+              "prenotazioni",
+              "home",
+              "mappa",
+              "profile"
+            ],
+            "item-spacing": 45.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "logo e cerca",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "shrink"
+              }
+            },
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "children": [
+              "logo_unilife_no_background 1",
+              "UniLife",
+              "Frame 6",
+              "cerca"
+            ]
+          },
+          {
+            "id": "CategoryList",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 115.0
+              }
+            },
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "children": "$categoriaContent",
+            "item-spacing": 10.0,
+            "scrollable": true
+          },
+          {
+            "id": "logo_unilife_no_background 1",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 90.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 90.0
+              }
+            },
+            "image-content": "logo_unilife_no_background_1.png",
+            "scale": "cover"
+          },
+          {
+            "id": "UniLife",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 154.0
+              },
+              "height-constraints": {
+                "sizing-mode": "shrink"
+              }
+            },
+            "font-weight": 800.0,
+            "text-content": "UniLife",
+            "overflow": "visible",
+            "max-lines": -1,
+            "text-align": "left",
+            "text-size": 36.0,
+            "line-height": 0.6666666412353516,
+            "typeface": "Shantell Sans"
+          },
+          {
+            "id": "Frame 6",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 85.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 90.0
+              }
+            },
+            "is-structured": false
+          },
+          {
+            "id": "cerca",
+            "padding": 7.0,
+            "border-radius": 100.0,
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.24705882352941178,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 4.0,
+              "offset-x": 0.0,
+              "offset-y": 4.0,
+              "spread": 0.0,
+              "blend-mode": "normal"
+            },
+            "tap-handler": "$click_cerca",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              }
+            },
+            "arrangement": "row",
+            "children": [
+              "ic_search 1"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "ic_search 1",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 36.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 36.0
+              }
+            },
+            "is-structured": false,
+            "children": [
+              "Vector"
+            ]
+          },
+          {
+            "id": "Vector",
+            "margin": {
+              "left": 4.09442138671875,
+              "top": 4.094459533691406,
+              "right": 3.937520980834961,
+              "bottom": 3.937498092651367
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              }
+            },
+            "vector-content": "vector.svg"
+          },
+          {
+            "id": "PROSSIMI EVENTI",
+            "font-weight": 700.0,
+            "color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 0.4627450980392157
+            },
+            "text-content": "PROSSIMI EVENTI",
+            "overflow": "visible",
+            "text-align": "left",
+            "text-size": 20.0,
+            "letter-spacing": -0.4,
+            "line-height": 1.25,
+            "typeface": "Afacad"
+          },
+          {
+            "id": "prenotazioni",
+            "padding": 7.0,
+            "border-radius": 100.0,
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              }
+            },
+            "children": [
+              "ic_ticket"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "home",
+            "padding": 7.0,
+            "border-radius": 100.0,
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.24705882352941178,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 4.0,
+              "offset-x": 0.0,
+              "offset-y": 4.0,
+              "spread": 0.0,
+              "blend-mode": "normal"
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              }
+            },
+            "children": [
+              "3"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 24.941176470588236,
+              "saturation": 1.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "mappa",
+            "padding": 7.0,
+            "border-radius": 100.0,
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              }
+            },
+            "children": [
+              "2"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "profile",
+            "padding": 7.0,
+            "border-radius": 100.0,
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 50.0
+              }
+            },
+            "children": [
+              "9"
+            ],
+            "item-spacing": 10.0,
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "ic_ticket",
+            "tap-handler": "$click_prenotazioni",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 28.005569458007812
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 19.255468368530273
+              }
+            },
+            "vector-content": "ic_ticket.svg"
+          },
+          {
+            "id": "3",
+            "tap-handler": "$click_home",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 25.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 25.0
+              }
+            },
+            "vector-content": "3.svg"
+          },
+          {
+            "id": "2",
+            "tap-handler": "$click_mappa",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 19.98653221130371
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 24.952733993530273
+              }
+            },
+            "vector-content": "2.svg"
+          },
+          {
+            "id": "9",
+            "tap-handler": "$click_profile",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 20.83754539489746
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 24.9846134185791
+              }
+            },
+            "vector-content": "9.svg"
+          }
+        ]
+      }
+    }
+  },
+  "parameters": {
+    "borderRadius": {
+      "data-type": "double",
+      "required": false,
+      "description": ""
+    },
+    "eventoContent": {
+      "data-type": "list-item",
+      "required": false,
+      "description": ""
+    },
+    "borderRadiusFooter": {
+      "data-type": "double",
+      "required": false,
+      "description": ""
+    },
+    "categoriaContent": {
+      "data-type": "list-item",
+      "required": false,
+      "description": ""
+    },
+    "click_cerca": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "click_prenotazioni": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "click_home": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "click_mappa": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "click_profile": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    }
+  },
+  "previews": [
+    {
+      "design": "Home screen figma",
+      "size": {
+        "width": 390.0,
+        "height": 844.0
+      }
+    }
+  ],
+  "adin-component-search-paths": [],
+  "image-search-paths": [],
+  "vector-search-paths": []
+}

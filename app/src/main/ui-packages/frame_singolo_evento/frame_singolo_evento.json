@@ -1,0 +1,338 @@
+{
+  "name": "frame_singolo_evento",
+  "version": 33,
+  "source-key": {
+    "type": "figma",
+    "file": "BXvwiUvB2zKmVtA2GJNey7",
+    "node": "1:6",
+    "version": "2207615175493971369",
+    "component-id": "7f4d4638467a3039db58dd483142295e3b4fb3bb"
+  },
+  "default": "FrameSingoloEvento",
+  "design": {
+    "atoms": [
+      {
+        "type": "group",
+        "id": "top_level",
+        "root": "true"
+      },
+      {
+        "type": "group",
+        "id": "FrameImage"
+      },
+      {
+        "type": "group",
+        "id": "FrameDescription"
+      },
+      {
+        "type": "image",
+        "id": "imageEvent"
+      },
+      {
+        "type": "text",
+        "id": "testoRigaEvento1"
+      },
+      {
+        "type": "text",
+        "id": "testoRigaEvento2"
+      },
+      {
+        "type": "group",
+        "id": "Frame 7"
+      },
+      {
+        "type": "group",
+        "id": "Map pin"
+      },
+      {
+        "type": "text",
+        "id": "testoRigaEvento3"
+      },
+      {
+        "type": "vector",
+        "id": "Icon"
+      }
+    ],
+    "modes": {
+      "FrameSingoloEvento": {
+        "rules": [
+          {
+            "id": "top_level",
+            "border-radius": 32.0,
+            "drop-shadow": {
+              "color": {
+                "alpha": 0.34901960784313724,
+                "hue": 0.0,
+                "saturation": 0.0,
+                "value": 0.0
+              },
+              "blur": 4.0,
+              "offset-x": 0.0,
+              "offset-y": 4.0,
+              "spread": 0.0,
+              "blend-mode": "normal"
+            },
+            "tap-handler": "$clickEvent",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "shrink"
+              }
+            },
+            "main-axis-align": "start",
+            "cross-axis-align": "start",
+            "children": [
+              "FrameImage",
+              "FrameDescription"
+            ],
+            "background-color": {
+              "alpha": 1.0,
+              "hue": 0.0,
+              "saturation": 0.0,
+              "value": 1.0
+            }
+          },
+          {
+            "id": "FrameImage",
+            "border-radius": 32.0,
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 179.0
+              }
+            },
+            "is-structured": false,
+            "children": [
+              "imageEvent"
+            ]
+          },
+          {
+            "id": "FrameDescription",
+            "padding": {
+              "left": 10.0,
+              "right": 10.0
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 75.0
+              }
+            },
+            "main-axis-align": "start",
+            "cross-axis-align": "start",
+            "children": [
+              "testoRigaEvento1",
+              "testoRigaEvento2",
+              "Frame 7"
+            ]
+          },
+          {
+            "id": "imageEvent",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 191.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 239.0
+              }
+            },
+            "image-content": "$eventImage",
+            "scale": "cover"
+          },
+          {
+            "id": "testoRigaEvento1",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 20.0
+              }
+            },
+            "font-weight": 700.0,
+            "color": {
+              "alpha": 1.0,
+              "hue": 24.941176470588236,
+              "saturation": 1.0,
+              "value": 1.0
+            },
+            "text-content": "$testoRigaEvento1",
+            "overflow": "visible",
+            "max-lines": -1,
+            "text-align": "left",
+            "text-size": 15.0,
+            "letter-spacing": -0.3,
+            "line-height": 1.6666667175292968,
+            "typeface": "Afacad"
+          },
+          {
+            "id": "testoRigaEvento2",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 20.0
+              }
+            },
+            "font-weight": 700.0,
+            "text-content": "$testoRigaEvento2",
+            "overflow": "visible",
+            "max-lines": -1,
+            "text-align": "left",
+            "text-size": 15.0,
+            "letter-spacing": -0.3,
+            "line-height": 1.6666667175292968,
+            "typeface": "Afacad"
+          },
+          {
+            "id": "Frame 7",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "shrink"
+              }
+            },
+            "arrangement": "row",
+            "main-axis-align": "start",
+            "children": [
+              "Map pin",
+              "testoRigaEvento3"
+            ],
+            "item-spacing": 10.0,
+            "clip-content": false
+          },
+          {
+            "id": "Map pin",
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "fixed",
+                "value": 17.0
+              },
+              "height-constraints": {
+                "sizing-mode": "fixed",
+                "value": 17.0
+              }
+            },
+            "is-structured": false,
+            "children": [
+              "Icon"
+            ]
+          },
+          {
+            "id": "testoRigaEvento3",
+            "font-weight": 700.0,
+            "color": {
+              "alpha": 1.0,
+              "hue": 24.941176470588236,
+              "saturation": 1.0,
+              "value": 1.0
+            },
+            "text-content": "$testoRigaEvento3",
+            "overflow": "visible",
+            "text-align": "left",
+            "text-size": 15.0,
+            "letter-spacing": -0.3,
+            "line-height": 1.6666667175292968,
+            "typeface": "Afacad"
+          },
+          {
+            "id": "Icon",
+            "margin": {
+              "left": 2.125,
+              "top": 0.708343505859375,
+              "right": 2.125,
+              "bottom": 0.7083234786987305
+            },
+            "alignment": {
+              "horizontal": {
+                "attachment": "start",
+                "offset": -0.75
+              },
+              "vertical": {
+                "attachment": "start",
+                "offset": -0.708343505859375
+              }
+            },
+            "size-constraints": {
+              "width-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              },
+              "height-constraints": {
+                "sizing-mode": "proportional",
+                "value": 1.0
+              }
+            },
+            "vector-content": "icon.svg"
+          }
+        ]
+      }
+    }
+  },
+  "parameters": {
+    "clickEvent": {
+      "data-type": "void-callback",
+      "required": false,
+      "description": ""
+    },
+    "eventImage": {
+      "data-type": "image",
+      "required": false,
+      "description": ""
+    },
+    "testoRigaEvento1": {
+      "data-type": "text",
+      "required": false,
+      "description": ""
+    },
+    "testoRigaEvento2": {
+      "data-type": "text",
+      "required": false,
+      "description": ""
+    },
+    "testoRigaEvento3": {
+      "data-type": "text",
+      "required": false,
+      "description": ""
+    }
+  },
+  "previews": [
+    {
+      "design": "FrameSingoloEvento",
+      "size": {
+        "width": 170.0,
+        "height": 254.0
+      },
+      "parameters": {
+        "eventImage": "image_event.png",
+        "testoRigaEvento1": "MER 12 APR - 22:30",
+        "testoRigaEvento2": "MERCOLEDI 16 APRILE....",
+        "testoRigaEvento3": "LA PLAZA"
+      }
+    }
+  ],
+  "adin-component-search-paths": [],
+  "image-search-paths": [],
+  "vector-search-paths": []
+}
