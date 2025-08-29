@@ -1,0 +1,81 @@
+package com.example.test2.viewmodel
+
+import android.util.Log
+import androidx.compose.runtime.mutableStateOf
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.example.test2.data.api.ApiManager
+import com.example.test2.data.entity.Category
+import com.example.test2.data.entity.Event
+import com.example.test2.repository.CategoryRepository
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.State
+import com.example.test2.repository.EventRepository
+
+import kotlinx.coroutines.launch
+import java.time.LocalDate
+
+class HomeViewModel : ViewModel() {
+    var isLoading by mutableStateOf(true)
+        private set
+
+    var errorMessage by mutableStateOf<String?>(null)
+        private set
+
+
+    private val cat_repository = CategoryRepository() // ✅ questa è la riga mancante!
+    private val event_repository = EventRepository()
+
+    private val _categorie = mutableStateOf<List<Category>>(emptyList())
+    private val _eventi = mutableStateOf<List<Event>>(emptyList())
+
+    val eventi: State<List<Event>> = _eventi
+    val categorie: State<List<Category>> = _categorie
+
+    init {
+        viewModelScope.launch {
+            launch { loadCategorie() }
+            launch { loadEvents() }
+        }
+    }
+
+
+    private fun loadCategorie() {
+        viewModelScope.launch {
+            isLoading = true
+            errorMessage = null
+            try {
+
+                val result = cat_repository.fetchCategory()
+                _categorie.value = result
+            } catch (e: Exception) {
+                errorMessage = "Errore categorie: ${e.localizedMessage}"
+                Log.e("HomeViewModel", errorMessage ?: "")
+            } finally {
+                isLoading = false
+            }
+        }
+    }
+
+
+    private fun loadEvents() {
+        viewModelScope.launch {
+            isLoading = true
+            errorMessage = null
+            try {
+                val result_event = event_repository.fetchEventi()
+                _eventi.value = result_event
+                Log.d("HomeViewModel", "Eventi ricevuti: ${result_event.size}")
+            } catch (e: Exception) {
+                errorMessage = "Errore eventi: ${e.localizedMessage}"
+                Log.e("HomeViewModel", errorMessage ?: "")
+            } finally {
+                isLoading = false
+            }
+        }
+    }
+
+}
+

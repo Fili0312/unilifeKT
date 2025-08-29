@@ -1,4 +1,5 @@
 [versions]
+accompanistBlur = "0.31.5-beta"
 agp = "8.9.1"
 kotlin = "2.0.21"
 coreKtx = "1.16.0"
@@ -10,6 +11,8 @@ activityCompose = "1.10.1"
 composeBom = "2025.04.00"
 
 [libraries]
+
+accompanist-blur = { module = "com.google.accompanist:accompanist-blur", version.ref = "accompanistBlur" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycleRuntimeKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
